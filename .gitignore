@@ -1,0 +1,17 @@
+# OS + tooling
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Large media / extras
+images/.trashed-*
+images/*.mov
+images/*.mp4
+images/*.avi
+images/*.mkv
