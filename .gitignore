@@ -15,3 +15,7 @@ images/*.mov
 images/*.mp4
 images/*.avi
 images/*.mkv
+
+# Local-only admin files
+admin.html
+admin.js
